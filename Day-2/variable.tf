@@ -8,7 +8,7 @@ variable "key_name" {
   default = "key_name"
 }
 variable "default_sg" {
-  default = sg-004f59fbc5bd80ebf
+  default = "sg-004f59fbc5bd80ebf"
 }
 variable "volume_size" {
   default = 10
